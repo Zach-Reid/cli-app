@@ -1,0 +1,16 @@
+com\airportcli\cli\models\City.class
+com\airportcli\cli\ApiClient$1.class
+com\airportcli\cli\ApiService$2.class
+com\airportcli\cli\ApiClient$3.class
+com\airportcli\cli\ApiClient$2.class
+com\airportcli\cli\ApiClient.class
+com\airportcli\cli\ApiService$1.class
+com\airportcli\cli\ApiClient$4.class
+com\airportcli\cli\models\Airport.class
+com\airportcli\cli\ApiService$4.class
+com\airportcli\cli\ApiService.class
+com\airportcli\cli\models\Aircraft.class
+com\airportcli\cli\DataMapper.class
+com\airportcli\cli\CliApp.class
+com\airportcli\cli\models\Passenger.class
+com\airportcli\cli\ApiService$3.class
